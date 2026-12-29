@@ -103,10 +103,18 @@ function applyConfig(data, isFileProtocol) {
   const file = gift.file || {};
   setText("gift-filename", file.displayName || "gift-file");
   setText("gift-description", file.description || "");
-
+  
   const downloadLink = document.getElementById("gift-download-link");
   if (file.path) downloadLink.href = file.path;
-  downloadLink.setAttribute("download", file.displayName || "");
+  
+  // Use explicit downloadName if provided, otherwise fall back to the filename in file.path
+  const fallbackName = (file.path || "").split("/").pop() || "";
+  const saveAsName = file.downloadName || fallbackName;
+  if (saveAsName) {
+    downloadLink.setAttribute("download", saveAsName);
+  } else {
+    downloadLink.removeAttribute("download");
+  }
   downloadLink.textContent = file.buttonText || "Download Gift";
 
   const iconImg = document.getElementById("gift-icon-img");
