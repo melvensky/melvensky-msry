@@ -35,7 +35,8 @@ const EMBEDDED_CONFIG = {
     "file": {
       "path": "gifts/CatCursorSetup.exe",
       "displayName": "Cat Cursor",
-      "icon": "gifts/cat.png",
+      "downloadName": "CatCursorSetup.exe",
+      "icon": "gifts/cat-cursor.png",
       "description": "Here's my belated Christmas Gift for you babi ^ ^",
       "buttonText": "Download Your Gift"
     }
