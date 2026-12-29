@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Late Christmas Note For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <div class="ambient-lights" aria-hidden="true">
+    <span class="glow glow-red"></span>
+    <span class="glow glow-gold"></span>
+    <span class="glow glow-pine"></span>
+  </div>
+
+  <main class="page">
+    <!-- HERO WITH CHRISTMAS PROPS -->
+    <header class="hero">
+      <div class="string-lights" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <p class="badge" id="badge-text">Late Christmas Edition</p>
+      <h1 id="hero-title">Merry (Slightly Late) Christmas</h1>
+      <p class="subtitle" id="hero-subtitle">Scroll down to read your letter and open your gift.</p>
+
+      <div class="props-stage" aria-hidden="true">
+        <div class="prop prop-tree">🎄</div>
+        <div class="prop prop-stocking">🧦</div>
+        <div class="prop prop-wreath">❄️</div>
+        <div class="prop prop-bell">🔔</div>
+        <div class="prop prop-cookie">🍪</div>
+      </div>
+
+      <a href="#letter-section" class="scroll-cta" id="scroll-hint">Scroll down to unwrap ↓</a>
+    </header>
+
+    <!-- SECTION 1: JSON-DRIVEN LETTER -->
+    <section id="letter-section" class="section">
+      <p class="section-label" id="letter-section-label">Section 01 • Open Letter</p>
+
+      <div class="envelope-shell">
+        <button type="button" id="envelope-toggle" class="envelope-card" aria-expanded="false" aria-controls="letter-paper">
+          <div class="wax-seal">💌</div>
+          <span class="envelope-title" id="envelope-label">Tap to Open Letter</span>
+          <span class="envelope-meta" id="letter-meta-preview">From letter.json</span>
+        </button>
+
+        <article id="letter-paper" class="letter-paper" hidden>
+          <div class="letter-header">
+            <div>
+              <p class="letter-to" id="letter-to">To My Love,</p>
+              <p class="letter-subject" id="letter-subject"></p>
+            </div>
+            <p class="letter-date" id="letter-date"></p>
+          </div>
+
+          <div id="letter-body" class="letter-body"></div>
+
+          <div class="letter-footer">
+            <p id="letter-signoff">With all my heart,</p>
+            <p class="letter-from" id="letter-from"></p>
+            <button type="button" id="close-letter-btn" class="ghost-btn">Fold Letter Back Up</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE GIFT BOX -->
+    <section id="gift-section" class="section">
+      <p class="section-label" id="gift-section-label">Section 02 • Under the Tree</p>
+
+      <div class="gift-card">
+        <h2 id="gift-heading">Your Gift Box</h2>
+        <p class="gift-instructions" id="gift-instructions">Click the box to reveal your download.</p>
+
+        <button type="button" id="gift-box-btn" class="gift-box-btn" aria-pressed="false">
+          <span class="gift-lid" aria-hidden="true"></span>
+          <span class="gift-ribbon-v" aria-hidden="true"></span>
+          <span class="gift-ribbon-h" aria-hidden="true"></span>
+          <span class="gift-bow" aria-hidden="true">🎀</span>
+          <span class="gift-label" id="gift-box-label">Click to Open Gift</span>
+        </button>
+
+        <div id="gift-reveal" class="gift-reveal" hidden>
+          <div class="file-chip">
+            <img id="gift-icon-img" class="file-icon-img" src="gifts/cat.png" alt="Cat Cursor icon" />
+            <div>
+              <strong id="gift-filename">Cat Cursor</strong>
+              <p id="gift-description">Ready to download.</p>
+            </div>
+          </div>
+          <a id="gift-download-link" class="download-btn" href="gifts/your-christmas-gift.txt" download>
+            Download Your Gift
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p id="footer-note">Made with care.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
