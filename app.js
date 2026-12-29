@@ -16,10 +16,11 @@ const EMBEDDED_CONFIG = {
     "paragraphs": [
       "I know this is arriving a little past Christmas Eve, so consider this my official late-delivery sleigh.",
       "No matter how far apart we are or how busy the days get, thinking of you still feels like stepping into a warm room after a long winter walk.",
-      "Thank you for your patience, your kindness, and every small moment we share. It's been a year since we've first met as friends and I'm looking forward to reach the first year of our realtionship and many many years more to come.",
+      "Thank you for your patience, your kindness, and every small moment we share.",
       "Thank you for understanding me at some days when I'm under the weather or that I'm not in the mood and I apologize for all the bad things that had happened between us.",
-      "",
-      "",
+      "Thank you for the love and the warmth that you gave me and the acceptance you've shown to me when there are times that I feel insecure and unsure of myself.",
+      "Thank you for being a part of my life bebs <3",
+      "It's been a year since we've first met as friends and I'm looking forward to reach the first year of our relationship and many many years more to come.",
       "I love you so much langga <3",
       "Scroll down when you're ready —I left something for you inside the gift box."
     ],
